@@ -1,12 +1,14 @@
 {
 	"@metadata": {
 		"authors": [
+			"Artsiom91",
 			"Chadyka",
 			"Plaga med",
 			"Tīgelika"
 		]
 	},
 	"wikidata-org-desc": "Канфігурацыя і налады Вікібазы, спецыфічныя для wikidata.org",
+	"wikibase-randomitem": "Выпадковы элемент",
 	"wikibase-queryservice": "Служба запытаў",
 	"data-access": "Доступ да даных"
 }
