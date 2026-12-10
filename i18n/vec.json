@@ -1,9 +1,25 @@
 {
 	"@metadata": {
 		"authors": [
-			"Fierodelveneto"
+			"Fierodelveneto",
+			"Vajotwo"
 		]
 	},
 	"wikidata-org-desc": "Configurasion e personałixasion de Wikibaxe che i xe spesìfeghi par wikidata.org",
-	"data-access": "Entrada dati"
+	"wikibase-randomitem": "Ełemento a cazo",
+	"wikibase-queryservice": "Servisio de interrogasion",
+	"data-access": "Entrada dati",
+	"gadget-section-wikidata": "Specìfeghi par Wikidata",
+	"gadget-section-lexemes": "Łèsemi",
+	"gadget-section-general": "Generałe",
+	"gadget-section-admin-gadgets": "Gadget par aministradori",
+	"tag-client-automatic-update": "Ajornamento automàtego da na wiki cołegà",
+	"tag-client-automatic-update-description": "Na modìfega fata in automàtego parché na pàjina cołegà ła xe stà spostà o scansełà.",
+	"tag-client-linkitem-change": "Canbio de łigamento al sito da na wiki cołegà",
+	"tag-client-linkitem-change-description": "Na modìfega fata doparando l’interfasa dei łigamenti ai siti su na wiki cołegà.",
+	"tag-data-bridge": "Ponte Wikidata",
+	"tag-termbox": "Ricuadro dei tèrmeni par dispositivi mòbiłi",
+	"tag-termbox-description": "Na modìfega fata doparando l’interfasa del ricuadro dei tèrmeni par dispositivi mòbiłi.",
+	"tag-wikidata-ui": "Interfasa de l’utensa de Wikidata",
+	"tag-wikidata-ui-description": "Na modìfega fata a man doparando l’interfasa normałe de l’utensa de Wikidata."
 }
