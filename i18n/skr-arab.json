@@ -1,9 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"gadget-section-lexemes": "مفرد لفظ",
-	"gadget-section-general": "عمومی"
+	"gadget-section-general": "عمومی",
+	"growthexperiments-homepage-impact-edited-items-trend-chart-count-label": "اوہناں شیاں تے نظارے جیڑھیاں {{GENDER:|تساں}} ترمیم کیتیاں ہن"
 }
