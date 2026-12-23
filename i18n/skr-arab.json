@@ -1,9 +1,32 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"wikidata-org-desc": "Wikibase واسطے ترتیب تے کسٹمائزیشن جیڑھیاں wikidata.org واسطے مخصوص ہن",
+	"wikibase-randomitem": "بے ترتیب آئٹم",
+	"wikibase-queryservice": "استفسار خدمت",
+	"data-access": "ڈیٹا تئیں پڄ",
+	"gadget-section-wikidata": "Wikidata مرکزی",
 	"gadget-section-lexemes": "مفرد لفظ",
-	"gadget-section-general": "عمومی"
+	"gadget-section-general": "عمومی",
+	"gadget-section-admin-gadgets": "منتظمین واسطے گیجٹس",
+	"tag-client-automatic-update": "جُڑے وکی توں خودکار تازہ کاری",
+	"tag-client-automatic-update-description": "ہک ترمیم جیڑھی خودکار طور تے کیتی ڳئی کیوں جو جُڑیا ورقا منتقل یا مٹایا ڳیا۔",
+	"tag-client-linkitem-change": "جُڑے وکی توں سائٹ لنک تبدیلی",
+	"tag-client-linkitem-change-description": "ہک ترمیم جیڑھی جُڑے وکی تے سائٹ لنکس UI ورت تے کیتی ڳئی۔",
+	"tag-data-bridge": "Wikidata برج",
+	"tag-termbox": "موبائل ٹرم باکس",
+	"tag-termbox-description": "ہک ترمیم جیڑھی موبائل ٹرم باکس انٹرفیس ورت تے کیتی ڳئی۔",
+	"tag-wikidata-ui": "Wikidata صارف انٹرفیس",
+	"tag-wikidata-ui-description": "ہک دستی ترمیم جیڑھی Wikidata تے باقاعدہ صارف انٹرفیس ورت تے کیتی ڳئی۔",
+	"wikiprojects-sidebar-wikiproject-astronomy": "WikiProject فلکیات",
+	"wikiprojects-sidebar-wikiproject-music": "WikiProject موسیقی",
+	"wikiprojects-sidebar-wikiproject-medicine": "WikiProject طب",
+	"wikiprojects-sidebar-wikiproject-datasets": "WikiProject ڈیٹاسیٹس",
+	"wikiprojects-sidebar-wikiproject-sum-of-all-paintings": "WikiProject ساریاں تصویراں دا مجموعہ",
+	"wikiprojects-sidebar-wikiproject-elections": "WikiProject انتخابات",
+	"growthexperiments-homepage-impact-edited-items-trend-chart-count-label": "اوہناں شیاں تے نظارے جیڑھیاں {{GENDER:|تساں}} ترمیم کیتیاں ہن"
 }
